@@ -1,0 +1,190 @@
+[2023-12-31 22:03:50,347] torch.distributed.run: [WARNING] 
+[2023-12-31 22:03:50,347] torch.distributed.run: [WARNING] *****************************************
+[2023-12-31 22:03:50,347] torch.distributed.run: [WARNING] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+[2023-12-31 22:03:50,347] torch.distributed.run: [WARNING] *****************************************
+Using the `WANDB_DISABLED` environment variable is deprecated and will be removed in v5. Use the --report_to flag to control the integrations used for logging result (for instance --report_to none).
+/opt/python3.10/site-packages/datasets/load.py:2479: FutureWarning: 'use_auth_token' was deprecated in favor of 'token' in version 2.14.0 and will be removed in 3.0.0.
+You can remove this warning by passing 'token=<use_auth_token>' instead.
+  warnings.warn(
+Using the `WANDB_DISABLED` environment variable is deprecated and will be removed in v5. Use the --report_to flag to control the integrations used for logging result (for instance --report_to none).
+/opt/python3.10/site-packages/datasets/load.py:2479: FutureWarning: 'use_auth_token' was deprecated in favor of 'token' in version 2.14.0 and will be removed in 3.0.0.
+You can remove this warning by passing 'token=<use_auth_token>' instead.
+  warnings.warn(
+Overwrite dataset info from restored data version if exists.
+Loading Dataset info from /home/pp23/pp23s22/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/1.0.0/f5562967961a45407fa15044c5535a607200983f
+Found cached dataset wikitext (/home/pp23/pp23s22/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/1.0.0/f5562967961a45407fa15044c5535a607200983f)
+Loading Dataset info from /home/pp23/pp23s22/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/1.0.0/f5562967961a45407fa15044c5535a607200983f
+[INFO|configuration_utils.py:739] 2023-12-31 22:03:58,937 >> loading configuration file config.json from cache at /home/pp23/pp23s22/.cache/huggingface/hub/models--gpt2/snapshots/11c5a3d5811f50298f278a704980280950aedb10/config.json
+[INFO|configuration_utils.py:802] 2023-12-31 22:03:58,939 >> Model config GPT2Config {
+  "_name_or_path": "gpt2",
+  "activation_function": "gelu_new",
+  "architectures": [
+    "GPT2LMHeadModel"
+  ],
+  "attn_pdrop": 0.1,
+  "bos_token_id": 50256,
+  "embd_pdrop": 0.1,
+  "eos_token_id": 50256,
+  "initializer_range": 0.02,
+  "layer_norm_epsilon": 1e-05,
+  "model_type": "gpt2",
+  "n_ctx": 1024,
+  "n_embd": 768,
+  "n_head": 12,
+  "n_inner": null,
+  "n_layer": 12,
+  "n_positions": 1024,
+  "reorder_and_upcast_attn": false,
+  "resid_pdrop": 0.1,
+  "scale_attn_by_inverse_layer_idx": false,
+  "scale_attn_weights": true,
+  "summary_activation": null,
+  "summary_first_dropout": 0.1,
+  "summary_proj_to_labels": true,
+  "summary_type": "cls_index",
+  "summary_use_proj": true,
+  "task_specific_params": {
+    "text-generation": {
+      "do_sample": true,
+      "max_length": 50
+    }
+  },
+  "transformers_version": "4.36.2",
+  "use_cache": true,
+  "vocab_size": 50257
+}
+
+[INFO|tokenization_auto.py:585] 2023-12-31 22:03:59,550 >> Could not locate the tokenizer configuration file, will try to use the model config instead.
+[INFO|configuration_utils.py:739] 2023-12-31 22:03:59,768 >> loading configuration file config.json from cache at /home/pp23/pp23s22/.cache/huggingface/hub/models--gpt2/snapshots/11c5a3d5811f50298f278a704980280950aedb10/config.json
+[INFO|configuration_utils.py:802] 2023-12-31 22:03:59,770 >> Model config GPT2Config {
+  "_name_or_path": "gpt2",
+  "activation_function": "gelu_new",
+  "architectures": [
+    "GPT2LMHeadModel"
+  ],
+  "attn_pdrop": 0.1,
+  "bos_token_id": 50256,
+  "embd_pdrop": 0.1,
+  "eos_token_id": 50256,
+  "initializer_range": 0.02,
+  "layer_norm_epsilon": 1e-05,
+  "model_type": "gpt2",
+  "n_ctx": 1024,
+  "n_embd": 768,
+  "n_head": 12,
+  "n_inner": null,
+  "n_layer": 12,
+  "n_positions": 1024,
+  "reorder_and_upcast_attn": false,
+  "resid_pdrop": 0.1,
+  "scale_attn_by_inverse_layer_idx": false,
+  "scale_attn_weights": true,
+  "summary_activation": null,
+  "summary_first_dropout": 0.1,
+  "summary_proj_to_labels": true,
+  "summary_type": "cls_index",
+  "summary_use_proj": true,
+  "task_specific_params": {
+    "text-generation": {
+      "do_sample": true,
+      "max_length": 50
+    }
+  },
+  "transformers_version": "4.36.2",
+  "use_cache": true,
+  "vocab_size": 50257
+}
+
+[INFO|tokenization_utils_base.py:2026] 2023-12-31 22:04:00,244 >> loading file vocab.json from cache at /home/pp23/pp23s22/.cache/huggingface/hub/models--gpt2/snapshots/11c5a3d5811f50298f278a704980280950aedb10/vocab.json
+[INFO|tokenization_utils_base.py:2026] 2023-12-31 22:04:00,244 >> loading file merges.txt from cache at /home/pp23/pp23s22/.cache/huggingface/hub/models--gpt2/snapshots/11c5a3d5811f50298f278a704980280950aedb10/merges.txt
+[INFO|tokenization_utils_base.py:2026] 2023-12-31 22:04:00,244 >> loading file tokenizer.json from cache at /home/pp23/pp23s22/.cache/huggingface/hub/models--gpt2/snapshots/11c5a3d5811f50298f278a704980280950aedb10/tokenizer.json
+[INFO|tokenization_utils_base.py:2026] 2023-12-31 22:04:00,244 >> loading file added_tokens.json from cache at None
+[INFO|tokenization_utils_base.py:2026] 2023-12-31 22:04:00,245 >> loading file special_tokens_map.json from cache at None
+[INFO|tokenization_utils_base.py:2026] 2023-12-31 22:04:00,245 >> loading file tokenizer_config.json from cache at None
+[INFO|configuration_utils.py:739] 2023-12-31 22:04:00,245 >> loading configuration file config.json from cache at /home/pp23/pp23s22/.cache/huggingface/hub/models--gpt2/snapshots/11c5a3d5811f50298f278a704980280950aedb10/config.json
+[INFO|configuration_utils.py:802] 2023-12-31 22:04:00,246 >> Model config GPT2Config {
+  "_name_or_path": "gpt2",
+  "activation_function": "gelu_new",
+  "architectures": [
+    "GPT2LMHeadModel"
+  ],
+  "attn_pdrop": 0.1,
+  "bos_token_id": 50256,
+  "embd_pdrop": 0.1,
+  "eos_token_id": 50256,
+  "initializer_range": 0.02,
+  "layer_norm_epsilon": 1e-05,
+  "model_type": "gpt2",
+  "n_ctx": 1024,
+  "n_embd": 768,
+  "n_head": 12,
+  "n_inner": null,
+  "n_layer": 12,
+  "n_positions": 1024,
+  "reorder_and_upcast_attn": false,
+  "resid_pdrop": 0.1,
+  "scale_attn_by_inverse_layer_idx": false,
+  "scale_attn_weights": true,
+  "summary_activation": null,
+  "summary_first_dropout": 0.1,
+  "summary_proj_to_labels": true,
+  "summary_type": "cls_index",
+  "summary_use_proj": true,
+  "task_specific_params": {
+    "text-generation": {
+      "do_sample": true,
+      "max_length": 50
+    }
+  },
+  "transformers_version": "4.36.2",
+  "use_cache": true,
+  "vocab_size": 50257
+}
+
+[INFO|modeling_utils.py:3344] 2023-12-31 22:04:00,343 >> loading weights file model.safetensors from cache at /home/pp23/pp23s22/.cache/huggingface/hub/models--gpt2/snapshots/11c5a3d5811f50298f278a704980280950aedb10/model.safetensors
+[INFO|configuration_utils.py:826] 2023-12-31 22:04:00,357 >> Generate config GenerationConfig {
+  "bos_token_id": 50256,
+  "eos_token_id": 50256
+}
+
+[INFO|modeling_utils.py:4185] 2023-12-31 22:04:01,902 >> All model checkpoint weights were used when initializing GPT2LMHeadModel.
+
+[INFO|modeling_utils.py:4193] 2023-12-31 22:04:01,902 >> All the weights of GPT2LMHeadModel were initialized from the model checkpoint at gpt2.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use GPT2LMHeadModel for predictions without further training.
+[INFO|configuration_utils.py:781] 2023-12-31 22:04:02,123 >> loading configuration file generation_config.json from cache at /home/pp23/pp23s22/.cache/huggingface/hub/models--gpt2/snapshots/11c5a3d5811f50298f278a704980280950aedb10/generation_config.json
+[INFO|configuration_utils.py:826] 2023-12-31 22:04:02,124 >> Generate config GenerationConfig {
+  "bos_token_id": 50256,
+  "eos_token_id": 50256
+}
+
+Loading cached processed dataset at /home/pp23/pp23s22/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/1.0.0/f5562967961a45407fa15044c5535a607200983f/cache-4e8021e8ccf5ba6d.arrow
+Loading cached processed dataset at /home/pp23/pp23s22/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/1.0.0/f5562967961a45407fa15044c5535a607200983f/cache-6c03bd3e850fe8f9.arrow
+Loading cached processed dataset at /home/pp23/pp23s22/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/1.0.0/f5562967961a45407fa15044c5535a607200983f/cache-399c798545264225.arrow
+Loading cached processed dataset at /home/pp23/pp23s22/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/1.0.0/f5562967961a45407fa15044c5535a607200983f/cache-6af7ac5542249d36.arrow
+Loading cached processed dataset at /home/pp23/pp23s22/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/1.0.0/f5562967961a45407fa15044c5535a607200983f/cache-94eee1fd50cc2259.arrow
+Loading cached processed dataset at /home/pp23/pp23s22/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/1.0.0/f5562967961a45407fa15044c5535a607200983f/cache-2444c150c4a8ef42.arrow
+[INFO|trainer.py:519] 2023-12-31 22:04:03,410 >> max_steps is given, it will override any value given in num_train_epochs
+[INFO|trainer.py:1706] 2023-12-31 22:04:03,590 >> ***** Running training *****
+[INFO|trainer.py:1707] 2023-12-31 22:04:03,590 >>   Num examples = 2,318
+[INFO|trainer.py:1708] 2023-12-31 22:04:03,590 >>   Num Epochs = 1
+[INFO|trainer.py:1709] 2023-12-31 22:04:03,590 >>   Instantaneous batch size per device = 1
+[INFO|trainer.py:1712] 2023-12-31 22:04:03,590 >>   Total train batch size (w. parallel, distributed & accumulation) = 2
+[INFO|trainer.py:1713] 2023-12-31 22:04:03,590 >>   Gradient Accumulation steps = 1
+[INFO|trainer.py:1714] 2023-12-31 22:04:03,590 >>   Total optimization steps = 200
+[INFO|trainer.py:1715] 2023-12-31 22:04:03,591 >>   Number of trainable parameters = 124,439,808
+  0%|          | 0/200 [00:00<?, ?it/s][W reducer.cpp:1346] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+[W reducer.cpp:1346] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+  0%|          | 1/200 [00:00<02:29,  1.33it/s]  1%|          | 2/200 [00:01<01:44,  1.90it/s]  2%|▏         | 3/200 [00:01<01:32,  2.13it/s]  2%|▏         | 4/200 [00:01<01:26,  2.26it/s]  2%|▎         | 5/200 [00:02<01:23,  2.35it/s]  3%|▎         | 6/200 [00:02<01:20,  2.40it/s]  4%|▎         | 7/200 [00:03<01:19,  2.44it/s]  4%|▍         | 8/200 [00:03<01:18,  2.46it/s]  4%|▍         | 9/200 [00:03<01:17,  2.48it/s]  5%|▌         | 10/200 [00:04<01:16,  2.49it/s]  6%|▌         | 11/200 [00:04<01:15,  2.49it/s]  6%|▌         | 12/200 [00:05<01:15,  2.50it/s]  6%|▋         | 13/200 [00:05<01:14,  2.51it/s]  7%|▋         | 14/200 [00:05<01:14,  2.51it/s]  8%|▊         | 15/200 [00:06<01:13,  2.51it/s]  8%|▊         | 16/200 [00:06<01:13,  2.50it/s]  8%|▊         | 17/200 [00:07<01:13,  2.51it/s]  9%|▉         | 18/200 [00:07<01:12,  2.51it/s] 10%|▉         | 19/200 [00:07<01:12,  2.51it/s] 10%|█         | 20/200 [00:08<01:11,  2.51it/s] 10%|█         | 21/200 [00:08<01:11,  2.51it/s] 11%|█         | 22/200 [00:09<01:10,  2.51it/s] 12%|█▏        | 23/200 [00:09<01:10,  2.52it/s] 12%|█▏        | 24/200 [00:09<01:09,  2.52it/s] 12%|█▎        | 25/200 [00:10<01:09,  2.51it/s] 13%|█▎        | 26/200 [00:10<01:09,  2.51it/s] 14%|█▎        | 27/200 [00:11<01:08,  2.51it/s] 14%|█▍        | 28/200 [00:11<01:08,  2.51it/s] 14%|█▍        | 29/200 [00:11<01:08,  2.51it/s] 15%|█▌        | 30/200 [00:12<01:07,  2.51it/s] 16%|█▌        | 31/200 [00:12<01:07,  2.51it/s] 16%|█▌        | 32/200 [00:13<01:06,  2.51it/s] 16%|█▋        | 33/200 [00:13<01:06,  2.51it/s] 17%|█▋        | 34/200 [00:13<01:06,  2.51it/s] 18%|█▊        | 35/200 [00:14<01:05,  2.51it/s] 18%|█▊        | 36/200 [00:14<01:05,  2.51it/s] 18%|█▊        | 37/200 [00:15<01:04,  2.51it/s] 19%|█▉        | 38/200 [00:15<01:04,  2.51it/s] 20%|█▉        | 39/200 [00:15<01:04,  2.51it/s] 20%|██        | 40/200 [00:16<01:03,  2.51it/s] 20%|██        | 41/200 [00:16<01:03,  2.51it/s] 21%|██        | 42/200 [00:17<01:02,  2.51it/s] 22%|██▏       | 43/200 [00:17<01:02,  2.51it/s] 22%|██▏       | 44/200 [00:17<01:02,  2.51it/s] 22%|██▎       | 45/200 [00:18<01:01,  2.51it/s] 23%|██▎       | 46/200 [00:18<01:01,  2.51it/s] 24%|██▎       | 47/200 [00:19<01:00,  2.51it/s] 24%|██▍       | 48/200 [00:19<01:00,  2.51it/s] 24%|██▍       | 49/200 [00:19<01:00,  2.51it/s] 25%|██▌       | 50/200 [00:20<00:59,  2.51it/s] 26%|██▌       | 51/200 [00:20<00:59,  2.51it/s] 26%|██▌       | 52/200 [00:21<00:59,  2.51it/s] 26%|██▋       | 53/200 [00:21<00:58,  2.51it/s] 27%|██▋       | 54/200 [00:21<00:58,  2.51it/s] 28%|██▊       | 55/200 [00:22<00:57,  2.51it/s] 28%|██▊       | 56/200 [00:22<00:57,  2.51it/s] 28%|██▊       | 57/200 [00:23<00:56,  2.51it/s] 29%|██▉       | 58/200 [00:23<00:56,  2.51it/s] 30%|██▉       | 59/200 [00:23<00:56,  2.51it/s] 30%|███       | 60/200 [00:24<00:55,  2.51it/s] 30%|███       | 61/200 [00:24<00:55,  2.51it/s] 31%|███       | 62/200 [00:25<00:55,  2.51it/s] 32%|███▏      | 63/200 [00:25<00:54,  2.51it/s] 32%|███▏      | 64/200 [00:25<00:54,  2.51it/s] 32%|███▎      | 65/200 [00:26<00:53,  2.51it/s] 33%|███▎      | 66/200 [00:26<00:53,  2.50it/s] 34%|███▎      | 67/200 [00:27<00:53,  2.51it/s] 34%|███▍      | 68/200 [00:27<00:52,  2.51it/s] 34%|███▍      | 69/200 [00:27<00:52,  2.51it/s] 35%|███▌      | 70/200 [00:28<00:51,  2.51it/s] 36%|███▌      | 71/200 [00:28<00:51,  2.50it/s] 36%|███▌      | 72/200 [00:29<00:51,  2.50it/s] 36%|███▋      | 73/200 [00:29<00:50,  2.50it/s] 37%|███▋      | 74/200 [00:29<00:50,  2.51it/s] 38%|███▊      | 75/200 [00:30<00:49,  2.50it/s] 38%|███▊      | 76/200 [00:30<00:49,  2.50it/s] 38%|███▊      | 77/200 [00:31<00:49,  2.51it/s] 39%|███▉      | 78/200 [00:31<00:48,  2.51it/s] 40%|███▉      | 79/200 [00:31<00:48,  2.51it/s] 40%|████      | 80/200 [00:32<00:47,  2.51it/s] 40%|████      | 81/200 [00:32<00:47,  2.51it/s] 41%|████      | 82/200 [00:33<00:46,  2.51it/s] 42%|████▏     | 83/200 [00:33<00:46,  2.51it/s] 42%|████▏     | 84/200 [00:33<00:46,  2.51it/s] 42%|████▎     | 85/200 [00:34<00:45,  2.51it/s] 43%|████▎     | 86/200 [00:34<00:45,  2.51it/s] 44%|████▎     | 87/200 [00:34<00:45,  2.51it/s] 44%|████▍     | 88/200 [00:35<00:44,  2.51it/s] 44%|████▍     | 89/200 [00:35<00:44,  2.51it/s] 45%|████▌     | 90/200 [00:36<00:43,  2.51it/s] 46%|████▌     | 91/200 [00:36<00:43,  2.51it/s] 46%|████▌     | 92/200 [00:36<00:43,  2.50it/s] 46%|████▋     | 93/200 [00:37<00:42,  2.50it/s] 47%|████▋     | 94/200 [00:37<00:42,  2.50it/s] 48%|████▊     | 95/200 [00:38<00:41,  2.51it/s] 48%|████▊     | 96/200 [00:38<00:41,  2.51it/s] 48%|████▊     | 97/200 [00:38<00:41,  2.51it/s] 49%|████▉     | 98/200 [00:39<00:40,  2.51it/s] 50%|████▉     | 99/200 [00:39<00:40,  2.51it/s] 50%|█████     | 100/200 [00:40<00:39,  2.51it/s] 50%|█████     | 101/200 [00:40<00:39,  2.51it/s] 51%|█████     | 102/200 [00:40<00:39,  2.51it/s] 52%|█████▏    | 103/200 [00:41<00:38,  2.50it/s] 52%|█████▏    | 104/200 [00:41<00:38,  2.50it/s] 52%|█████▎    | 105/200 [00:42<00:37,  2.51it/s] 53%|█████▎    | 106/200 [00:42<00:37,  2.51it/s] 54%|█████▎    | 107/200 [00:42<00:37,  2.51it/s] 54%|█████▍    | 108/200 [00:43<00:36,  2.51it/s] 55%|█████▍    | 109/200 [00:43<00:36,  2.51it/s] 55%|█████▌    | 110/200 [00:44<00:35,  2.51it/s] 56%|█████▌    | 111/200 [00:44<00:35,  2.51it/s] 56%|█████▌    | 112/200 [00:44<00:35,  2.50it/s] 56%|█████▋    | 113/200 [00:45<00:34,  2.51it/s] 57%|█████▋    | 114/200 [00:45<00:34,  2.50it/s] 57%|█████▊    | 115/200 [00:46<00:33,  2.50it/s] 58%|█████▊    | 116/200 [00:46<00:33,  2.51it/s] 58%|█████▊    | 117/200 [00:46<00:33,  2.51it/s] 59%|█████▉    | 118/200 [00:47<00:32,  2.51it/s] 60%|█████▉    | 119/200 [00:47<00:32,  2.51it/s] 60%|██████    | 120/200 [00:48<00:31,  2.51it/s] 60%|██████    | 121/200 [00:48<00:31,  2.51it/s] 61%|██████    | 122/200 [00:48<00:31,  2.51it/s] 62%|██████▏   | 123/200 [00:49<00:30,  2.51it/s] 62%|██████▏   | 124/200 [00:49<00:30,  2.51it/s] 62%|██████▎   | 125/200 [00:50<00:29,  2.50it/s] 63%|██████▎   | 126/200 [00:50<00:29,  2.50it/s] 64%|██████▎   | 127/200 [00:50<00:29,  2.50it/s] 64%|██████▍   | 128/200 [00:51<00:28,  2.51it/s] 64%|██████▍   | 129/200 [00:51<00:28,  2.51it/s] 65%|██████▌   | 130/200 [00:52<00:27,  2.51it/s] 66%|██████▌   | 131/200 [00:52<00:27,  2.51it/s] 66%|██████▌   | 132/200 [00:52<00:27,  2.50it/s] 66%|██████▋   | 133/200 [00:53<00:26,  2.50it/s] 67%|██████▋   | 134/200 [00:53<00:26,  2.50it/s] 68%|██████▊   | 135/200 [00:54<00:25,  2.50it/s] 68%|██████▊   | 136/200 [00:54<00:25,  2.50it/s] 68%|██████▊   | 137/200 [00:54<00:25,  2.50it/s] 69%|██████▉   | 138/200 [00:55<00:24,  2.51it/s] 70%|██████▉   | 139/200 [00:55<00:24,  2.51it/s] 70%|███████   | 140/200 [00:56<00:23,  2.50it/s] 70%|███████   | 141/200 [00:56<00:23,  2.50it/s] 71%|███████   | 142/200 [00:56<00:23,  2.50it/s] 72%|███████▏  | 143/200 [00:57<00:22,  2.50it/s] 72%|███████▏  | 144/200 [00:57<00:22,  2.50it/s] 72%|███████▎  | 145/200 [00:58<00:21,  2.50it/s] 73%|███████▎  | 146/200 [00:58<00:21,  2.51it/s] 74%|███████▎  | 147/200 [00:58<00:21,  2.51it/s] 74%|███████▍  | 148/200 [00:59<00:20,  2.50it/s] 74%|███████▍  | 149/200 [00:59<00:20,  2.50it/s] 75%|███████▌  | 150/200 [01:00<00:19,  2.51it/s] 76%|███████▌  | 151/200 [01:00<00:19,  2.50it/s] 76%|███████▌  | 152/200 [01:00<00:19,  2.50it/s] 76%|███████▋  | 153/200 [01:01<00:18,  2.51it/s] 77%|███████▋  | 154/200 [01:01<00:18,  2.50it/s] 78%|███████▊  | 155/200 [01:02<00:17,  2.51it/s] 78%|███████▊  | 156/200 [01:02<00:17,  2.51it/s] 78%|███████▊  | 157/200 [01:02<00:17,  2.51it/s] 79%|███████▉  | 158/200 [01:03<00:16,  2.51it/s] 80%|███████▉  | 159/200 [01:03<00:16,  2.50it/s] 80%|████████  | 160/200 [01:04<00:15,  2.50it/s] 80%|████████  | 161/200 [01:04<00:15,  2.50it/s] 81%|████████  | 162/200 [01:04<00:15,  2.50it/s] 82%|████████▏ | 163/200 [01:05<00:14,  2.50it/s] 82%|████████▏ | 164/200 [01:05<00:14,  2.50it/s] 82%|████████▎ | 165/200 [01:06<00:14,  2.50it/s] 83%|████████▎ | 166/200 [01:06<00:13,  2.50it/s] 84%|████████▎ | 167/200 [01:06<00:13,  2.50it/s] 84%|████████▍ | 168/200 [01:07<00:12,  2.50it/s] 84%|████████▍ | 169/200 [01:07<00:12,  2.51it/s] 85%|████████▌ | 170/200 [01:08<00:11,  2.50it/s] 86%|████████▌ | 171/200 [01:08<00:11,  2.51it/s] 86%|████████▌ | 172/200 [01:08<00:11,  2.51it/s] 86%|████████▋ | 173/200 [01:09<00:10,  2.51it/s] 87%|████████▋ | 174/200 [01:09<00:10,  2.51it/s] 88%|████████▊ | 175/200 [01:10<00:09,  2.50it/s] 88%|████████▊ | 176/200 [01:10<00:09,  2.50it/s] 88%|████████▊ | 177/200 [01:10<00:09,  2.50it/s] 89%|████████▉ | 178/200 [01:11<00:08,  2.50it/s] 90%|████████▉ | 179/200 [01:11<00:08,  2.50it/s] 90%|█████████ | 180/200 [01:12<00:07,  2.50it/s] 90%|█████████ | 181/200 [01:12<00:07,  2.51it/s] 91%|█████████ | 182/200 [01:12<00:07,  2.50it/s] 92%|█████████▏| 183/200 [01:13<00:06,  2.50it/s] 92%|█████████▏| 184/200 [01:13<00:06,  2.50it/s] 92%|█████████▎| 185/200 [01:14<00:05,  2.50it/s] 93%|█████████▎| 186/200 [01:14<00:05,  2.51it/s] 94%|█████████▎| 187/200 [01:14<00:05,  2.51it/s] 94%|█████████▍| 188/200 [01:15<00:04,  2.50it/s] 94%|█████████▍| 189/200 [01:15<00:04,  2.51it/s] 95%|█████████▌| 190/200 [01:16<00:03,  2.51it/s] 96%|█████████▌| 191/200 [01:16<00:03,  2.50it/s] 96%|█████████▌| 192/200 [01:16<00:03,  2.50it/s] 96%|█████████▋| 193/200 [01:17<00:02,  2.50it/s] 97%|█████████▋| 194/200 [01:17<00:02,  2.51it/s] 98%|█████████▊| 195/200 [01:18<00:01,  2.51it/s] 98%|█████████▊| 196/200 [01:18<00:01,  2.51it/s] 98%|█████████▊| 197/200 [01:18<00:01,  2.50it/s] 99%|█████████▉| 198/200 [01:19<00:00,  2.50it/s]100%|█████████▉| 199/200 [01:19<00:00,  2.50it/s]100%|██████████| 200/200 [01:20<00:00,  2.50it/s][INFO|trainer.py:1947] 2023-12-31 22:05:23,803 >> 
+
+Training completed. Do not forget to share your model on huggingface.co/models =)
+
+
+                                                 100%|██████████| 200/200 [01:20<00:00,  2.50it/s]100%|██████████| 200/200 [01:20<00:00,  2.49it/s]
+[INFO|trainer.py:2889] 2023-12-31 22:05:23,847 >> Saving model checkpoint to /home/pp23/pp23s22/GPT_DDP_weights
+[INFO|configuration_utils.py:483] 2023-12-31 22:05:23,858 >> Configuration saved in /home/pp23/pp23s22/GPT_DDP_weights/config.json
+[INFO|configuration_utils.py:594] 2023-12-31 22:05:23,860 >> Configuration saved in /home/pp23/pp23s22/GPT_DDP_weights/generation_config.json
+[INFO|modeling_utils.py:2382] 2023-12-31 22:05:25,712 >> Model weights saved in /home/pp23/pp23s22/GPT_DDP_weights/pytorch_model.bin
+[INFO|tokenization_utils_base.py:2432] 2023-12-31 22:05:25,716 >> tokenizer config file saved in /home/pp23/pp23s22/GPT_DDP_weights/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2441] 2023-12-31 22:05:25,718 >> Special tokens file saved in /home/pp23/pp23s22/GPT_DDP_weights/special_tokens_map.json
+[INFO|modelcard.py:452] 2023-12-31 22:05:26,421 >> Dropping the following result as it does not have all the necessary fields:
+{'task': {'name': 'Causal Language Modeling', 'type': 'text-generation'}, 'dataset': {'name': 'wikitext wikitext-2-raw-v1', 'type': 'wikitext', 'args': 'wikitext-2-raw-v1'}}

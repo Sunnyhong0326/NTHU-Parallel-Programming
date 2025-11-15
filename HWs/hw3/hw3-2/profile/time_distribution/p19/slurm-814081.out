@@ -1,0 +1,26 @@
+==295199== NVPROF is profiling process 295199, command: ./hw3-2 ./cases/p19k1 ./outputs/p19k1
+==295199== Profiling application: ./hw3-2 ./cases/p19k1 ./outputs/p19k1
+==295199== Profiling result:
+            Type  Time(%)      Time     Calls       Avg       Min       Max  Name
+ GPU activities:   92.04%  6.46352s       297  21.763ms  21.477ms  22.135ms  Phase3(int*, int, int)
+                    3.21%  225.57ms         1  225.57ms  225.57ms  225.57ms  [CUDA memcpy HtoD]
+                    3.16%  221.98ms         1  221.98ms  221.98ms  221.98ms  [CUDA memcpy DtoH]
+                    1.49%  104.33ms       297  351.29us  340.45us  370.05us  Phase2(int*, int, int)
+                    0.10%  104.33ms       297  23.852us  23.329us  24.609us  Phase1(int*, int, int)
+      API calls:   97.47%  7.02066s         2  3.51033s  225.65ms  6.79502s  cudaMemcpy2D
+                    2.47%  177.61ms         1  177.61ms  177.61ms  177.61ms  cudaHostRegister
+                    0.03%  2.3075ms       891  2.5890us  2.0100us  189.59us  cudaLaunchKernel
+                    0.02%  1.1735ms         1  1.1735ms  1.1735ms  1.1735ms  cudaMallocPitch
+                    0.01%  748.15us         1  748.15us  748.15us  748.15us  cudaFree
+                    0.00%  268.70us       202  1.3300us     104ns  61.077us  cuDeviceGetAttribute
+                    0.00%  28.856us         2  14.428us  3.7170us  25.139us  cuDeviceGetName
+                    0.00%  12.707us         2  6.3530us  1.4150us  11.292us  cuDeviceGetPCIBusId
+                    0.00%  1.0030us         3     334ns     176ns     623ns  cuDeviceGetCount
+                    0.00%     867ns         4     216ns     107ns     440ns  cuDeviceGet
+                    0.00%     551ns         2     275ns     226ns     325ns  cuDeviceTotalMem
+                    0.00%     330ns         2     165ns     150ns     180ns  cuDeviceGetUuid
+                    0.00%     298ns         1     298ns     298ns     298ns  cuModuleGetLoadingMode
+numV: 18947
+numE: 333397
+I/O time: 5.341369 sec
+Total time: 12.723925

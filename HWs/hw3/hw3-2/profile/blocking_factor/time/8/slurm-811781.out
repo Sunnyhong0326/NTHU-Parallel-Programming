@@ -1,0 +1,24 @@
+==281972== NVPROF is profiling process 281972, command: ./hw3-2 ./cases/c20.1 ./outputs/c20.1
+==281972== Profiling application: ./hw3-2 ./cases/c20.1 ./outputs/c20.1
+==281972== Profiling result:
+            Type  Time(%)      Time     Calls       Avg       Min       Max  Name
+ GPU activities:   98.78%  3.51998s       625  5.6320ms  1.9871ms  73.844ms  Phase3(int*, int, int)
+                    0.54%  19.091ms         1  19.091ms  19.091ms  19.091ms  [CUDA memcpy HtoD]
+numV: 5000
+numE: 7594839
+                    0.43%  15.397ms         1  15.397ms  15.397ms  15.397ms  [CUDA memcpy DtoH]
+                    0.19%  6.7133ms       625  10.741us  9.1840us  20.736us  Phase2(int*, int, int)
+                    0.06%  2.2742ms       625  3.6380us  3.1030us  12.576us  Phase1(int*, int, int)
+      API calls:   52.10%  1.97895s         2  989.47ms  19.197ms  1.95975s  cudaMemcpy2D
+                   45.90%  1.74371s      1875  929.98us  2.0950us  73.839ms  cudaLaunchKernel
+                    1.98%  75.243ms         1  75.243ms  75.243ms  75.243ms  cudaHostRegister
+                    0.01%  259.77us       202  1.2850us     107ns  60.863us  cuDeviceGetAttribute
+                    0.01%  231.79us         1  231.79us  231.79us  231.79us  cudaMallocPitch
+                    0.00%  180.26us         1  180.26us  180.26us  180.26us  cudaFree
+                    0.00%  24.889us         2  12.444us  3.8520us  21.037us  cuDeviceGetName
+                    0.00%  10.499us         2  5.2490us  1.7110us  8.7880us  cuDeviceGetPCIBusId
+                    0.00%  1.0360us         3     345ns     159ns     687ns  cuDeviceGetCount
+                    0.00%     860ns         4     215ns     109ns     461ns  cuDeviceGet
+                    0.00%     601ns         2     300ns     262ns     339ns  cuDeviceTotalMem
+                    0.00%     334ns         2     167ns     138ns     196ns  cuDeviceGetUuid
+                    0.00%     237ns         1     237ns     237ns     237ns  cuModuleGetLoadingMode

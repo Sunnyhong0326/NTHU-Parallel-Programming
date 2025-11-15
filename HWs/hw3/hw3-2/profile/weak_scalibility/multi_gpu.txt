@@ -1,0 +1,25 @@
+numV: 28979
+numE: 846160
+I/O time: 12.370661 sec
+Total time: 25.835690
+==290484== Profiling result:
+            Type  Time(%)      Time     Calls       Avg       Min       Max  Name
+ GPU activities:   89.48%  21.9416s       906  24.218ms  23.674ms  24.778ms  Phase3(int*, int, int, int)
+                    4.32%  1.05847s       455  2.3263ms  1.1491ms  266.58ms  [CUDA memcpy HtoD]
+                    4.20%  1.03068s       454  2.2702ms  1.1292ms  258.34ms  [CUDA memcpy DtoH]
+                    1.91%  468.04ms       906  516.60us  500.36us  543.24us  Phase2(int*, int, int)
+                    0.09%  21.139ms       906  23.332us  22.688us  31.552us  Phase1(int*, int, int)
+      API calls:   95.69%  13.3727s       909  14.711ms  1.1564ms  293.23ms  cudaMemcpy
+                    2.14%  298.65ms         2  149.32ms  196.22us  298.45ms  cudaMalloc
+                    2.08%  290.53ms         1  290.53ms  290.53ms  290.53ms  cudaHostRegister
+                    0.07%  9.4849ms      2718  3.4890us  2.0350us  949.26us  cudaLaunchKernel
+                    0.02%  3.0834ms         2  1.5417ms  1.5311ms  1.5523ms  cudaFree
+                    0.00%  252.66us       202  1.2500us     104ns  60.102us  cuDeviceGetAttribute
+                    0.00%  11.017us         2  5.5080us  3.5910us  7.4260us  cuDeviceGetName
+                    0.00%  10.488us         2  5.2440us  1.1580us  9.3300us  cuDeviceGetPCIBusId
+                    0.00%  6.8020us         2  3.4010us  3.3140us  3.4880us  cudaSetDevice
+                    0.00%     937ns         3     312ns     152ns     609ns  cuDeviceGetCount
+                    0.00%     785ns         4     196ns     105ns     396ns  cuDeviceGet
+                    0.00%     485ns         2     242ns     211ns     274ns  cuDeviceTotalMem
+                    0.00%     340ns         2     170ns     156ns     184ns  cuDeviceGetUuid
+                    0.00%     239ns         1     239ns     239ns     239ns  cuModuleGetLoadingMode

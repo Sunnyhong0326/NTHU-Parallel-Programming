@@ -1,0 +1,122 @@
+[1mdiff --git a/src/ucp/core/ucp_context.c b/src/ucp/core/ucp_context.c[m
+[1mindex 304a3fa..537a52f 100644[m
+[1m--- a/src/ucp/core/ucp_context.c[m
+[1m+++ b/src/ucp/core/ucp_context.c[m
+[36m@@ -25,7 +25,7 @@[m
+ #include <ucs/vfs/base/vfs_obj.h>[m
+ #include <string.h>[m
+ #include <dlfcn.h>[m
+[31m-[m
+[32m+[m[32m#include <stdio.h>[m
+ [m
+ #define UCP_RSC_CONFIG_ALL    "all"[m
+ [m
+[36m@@ -2151,7 +2151,7 @@[m [mucs_status_t ucp_init_version(unsigned api_major_version, unsigned api_minor_ver[m
+     if (status != UCS_OK) {[m
+         goto err_free_ctx;[m
+     }[m
+[31m-[m
+[32m+[m[32m    // ucp_config_print(config, stdout, NULL, UCS_CONFIG_PRINT_TLS);[m
+     /* always init MT lock in context even though it is disabled by user,[m
+      * because we need to use context lock to protect ucp_mem_ and ucp_rkey_[m
+      * routines */[m
+[1mdiff --git a/src/ucp/core/ucp_worker.c b/src/ucp/core/ucp_worker.c[m
+[1mindex 5adcee9..fff1a3d 100644[m
+[1m--- a/src/ucp/core/ucp_worker.c[m
+[1m+++ b/src/ucp/core/ucp_worker.c[m
+[36m@@ -1765,6 +1765,7 @@[m [mucp_worker_print_used_tls(ucp_worker_h worker, ucp_worker_cfg_index_t cfg_index)[m
+ {[m
+     const ucp_ep_config_key_t *key = &ucs_array_elem(&worker->ep_config,[m
+                                                      cfg_index).key;[m
+[32m+[m[32m    ucp_config_t *dconfig = NULL;[m
+     ucp_context_h context          = worker->context;[m
+     UCS_STRING_BUFFER_ONSTACK(strb, 256);[m
+     ucp_lane_map_t tag_lanes_map    = 0;[m
+[36m@@ -1777,7 +1778,6 @@[m [mucp_worker_print_used_tls(ucp_worker_h worker, ucp_worker_cfg_index_t cfg_index)[m
+     int amo_emul                    = 0;[m
+     int num_valid_lanes             = 0;[m
+     ucp_lane_index_t lane;[m
+[31m-[m
+     ucp_ep_config_name(worker, cfg_index, &strb);[m
+ [m
+     for (lane = 0; lane < key->num_lanes; ++lane) {[m
+[36m@@ -1849,10 +1849,11 @@[m [mucp_worker_print_used_tls(ucp_worker_h worker, ucp_worker_cfg_index_t cfg_index)[m
+     ucp_worker_add_feature_rsc(context, key, am_lanes_map, "am", &strb);[m
+     ucp_worker_add_feature_rsc(context, key, stream_lanes_map, "stream", &strb);[m
+     ucp_worker_add_feature_rsc(context, key, ka_lanes_map, "ka", &strb);[m
+[31m-[m
+[31m-    ucs_string_buffer_rtrim(&strb, "; ");[m
+[31m-[m
+[31m-    ucs_info("%s", ucs_string_buffer_cstr(&strb));[m
+[32m+[m[41m    [m
+[32m+[m[32m    ucp_config_read(NULL, NULL, &dconfig);[m
+[32m+[m[32m    // ucp_fill_config(context, params, config);[m
+[32m+[m[32m    ucp_config_print(dconfig, stdout, NULL, UCS_CONFIG_PRINT_TLS);[m
+[32m+[m[32m    printf("%s\n", ucs_string_buffer_cstr(&strb));[m
+ }[m
+ [m
+ static ucs_status_t ucp_worker_init_mpools(ucp_worker_h worker)[m
+[36m@@ -2100,9 +2101,8 @@[m [mucs_status_t ucp_worker_get_ep_config(ucp_worker_h worker,[m
+                                         UCP_FEATURE_AM, UCP_OP_ID_AM_SEND,[m
+                                         UCP_PROTO_FLAG_AM_SHORT, key->am_lane,[m
+                                         &ep_config->am_u.max_eager_short);[m
+[31m-    } else {[m
+[31m-        ucp_worker_print_used_tls(worker, ep_cfg_index);[m
+     }[m
+[32m+[m[32m    ucp_worker_print_used_tls(worker, ep_cfg_index);[m
+ [m
+ out:[m
+     *cfg_index_p = ep_cfg_index;[m
+[36m@@ -2321,7 +2321,8 @@[m [mucs_status_t ucp_worker_create(ucp_context_h context,[m
+     if (worker == NULL) {[m
+         return UCS_ERR_NO_MEMORY;[m
+     }[m
+[31m-[m
+[32m+[m[41m    [m
+[32m+[m[32m    // printf("num tls: %ld\n", context->proto_bitmap);[m
+     worker->context              = context;[m
+     worker->uuid                 = ucs_generate_uuid((uintptr_t)worker);[m
+     worker->flush_ops_count      = 0;[m
+[1mdiff --git a/src/ucs/config/parser.c b/src/ucs/config/parser.c[m
+[1mindex 82bc04b..f5dbb0e 100644[m
+[1m--- a/src/ucs/config/parser.c[m
+[1m+++ b/src/ucs/config/parser.c[m
+[36m@@ -1855,6 +1855,7 @@[m [mvoid ucs_config_parser_print_opts(FILE *stream, const char *title, const void *o[m
+                                   const char *prefix, ucs_config_print_flags_t flags)[m
+ {[m
+     ucs_config_parser_prefix_t table_prefix_elem;[m
+[32m+[m[41m    [m
+     UCS_LIST_HEAD(prefix_list);[m
+ [m
+     if (flags & UCS_CONFIG_PRINT_DOC) {[m
+[36m@@ -1878,8 +1879,14 @@[m [mvoid ucs_config_parser_print_opts(FILE *stream, const char *title, const void *o[m
+     }[m
+ [m
+     // TODO: PP-HW4[m
+[31m-    if (flags /*& UCS_CONFIG_PRINT_TLS*/) {[m
+[31m-[m
+[32m+[m[32m    if (flags & UCS_CONFIG_PRINT_TLS) {[m
+[32m+[m[32m        char value_buf[128] = {};[m
+[32m+[m[32m        ucs_config_field_t *field = fields + 4;[m
+[32m+[m[32m        snprintf(value_buf, sizeof(value_buf), "=");[m
+[32m+[m[32m        field->parser.write(value_buf + 1, sizeof(value_buf) - 2,[m
+[32m+[m[32m                            (char*)opts + field->offset,[m
+[32m+[m[32m                            field->parser.arg);[m
+[32m+[m[32m        fprintf(stream, "%s%s%s\n", prefix, field->name, value_buf);[m
+     }[m
+ [m
+     if (flags & UCS_CONFIG_PRINT_HEADER) {[m
+[1mdiff --git a/src/ucs/config/types.h b/src/ucs/config/types.h[m
+[1mindex c300a6b..cf2c72a 100644[m
+[1m--- a/src/ucs/config/types.h[m
+[1m+++ b/src/ucs/config/types.h[m
+[36m@@ -90,7 +90,8 @@[m [mtypedef enum {[m
+     UCS_CONFIG_PRINT_HEADER          = UCS_BIT(1),[m
+     UCS_CONFIG_PRINT_DOC             = UCS_BIT(2),[m
+     UCS_CONFIG_PRINT_HIDDEN          = UCS_BIT(3),[m
+[31m-    UCS_CONFIG_PRINT_COMMENT_DEFAULT = UCS_BIT(4)[m
+[32m+[m[32m    UCS_CONFIG_PRINT_COMMENT_DEFAULT = UCS_BIT(4),[m
+[32m+[m[32m    UCS_CONFIG_PRINT_TLS             = UCS_BIT(5)[m
+ } ucs_config_print_flags_t;[m
+ [m
+ [m

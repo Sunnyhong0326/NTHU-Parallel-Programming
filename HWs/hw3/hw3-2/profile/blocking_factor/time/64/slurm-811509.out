@@ -1,0 +1,24 @@
+==279799== NVPROF is profiling process 279799, command: ./hw3-2 ./cases/c20.1 ./outputs/c20.1
+==279799== Profiling application: ./hw3-2 ./cases/c20.1 ./outputs/c20.1
+==279799== Profiling result:
+            Type  Time(%)      Time     Calls       Avg       Min       Max  Name
+ GPU activities:   75.18%  126.08ms        79  1.5960ms  1.4847ms  4.9331ms  Phase3(int*, int, int)
+                    9.52%  15.967ms         1  15.967ms  15.967ms  15.967ms  [CUDA memcpy HtoD]
+                    9.36%  15.701ms         1  15.701ms  15.701ms  15.701ms  [CUDA memcpy DtoH]
+                    4.82%  8.0862ms        79  102.36us  99.265us  105.70us  Phase2(int*, int, int)
+                    1.11%  1.8665ms        79  23.627us  23.264us  25.824us  Phase1(int*, int, int)
+      API calls:   72.95%  455.10ms         1  455.10ms  455.10ms  455.10ms  cudaHostRegister
+                   26.81%  167.24ms         2  83.622ms  16.003ms  151.24ms  cudaMemcpy2D
+                    0.11%  696.12us       237  2.9370us  2.0160us  138.28us  cudaLaunchKernel
+                    0.05%  319.84us         1  319.84us  319.84us  319.84us  cudaMallocPitch
+                    0.04%  250.22us       202  1.2380us     105ns  59.471us  cuDeviceGetAttribute
+                    0.03%  183.10us         1  183.10us  183.10us  183.10us  cudaFree
+                    0.00%  13.161us         2  6.5800us  3.7320us  9.4290us  cuDeviceGetName
+                    0.00%  10.115us         2  5.0570us  1.4320us  8.6830us  cuDeviceGetPCIBusId
+                    0.00%  1.0070us         3     335ns     157ns     679ns  cuDeviceGetCount
+                    0.00%     771ns         4     192ns     111ns     381ns  cuDeviceGet
+                    0.00%     456ns         2     228ns     198ns     258ns  cuDeviceTotalMem
+                    0.00%     333ns         2     166ns     142ns     191ns  cuDeviceGetUuid
+                    0.00%     279ns         1     279ns     279ns     279ns  cuModuleGetLoadingMode
+numV: 5000
+numE: 7594839

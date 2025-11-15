@@ -1,0 +1,27 @@
+==279966== NVPROF is profiling process 279966, command: ./hw3-2 ./cases/c20.1 ./outputs/c20.1
+==279966== Some kernel(s) will be replayed on device 0 in order to collect all events/metrics.
+==279966== Profiling application: ./hw3-2 ./cases/c20.1 ./outputs/c20.1
+==279966== Profiling result:
+==279966== Metric result:
+Invocations                               Metric Name                        Metric Description         Min         Max         Avg
+Device "NVIDIA GeForce GTX 1080 (0)"
+    Kernel: Phase1(int*, int, int)
+        157                              inst_integer                      Integer Instructions       69376       69376       69376
+        157                    shared_load_throughput             Shared Memory Load Throughput  34.380GB/s  58.462GB/s  43.800GB/s
+        157                   shared_store_throughput            Shared Memory Store Throughput  16.728GB/s  28.634GB/s  21.514GB/s
+        157                            gld_throughput                    Global Load Throughput  332.62MB/s  485.37MB/s  422.78MB/s
+        157                            gst_throughput                   Global Store Throughput   3e+08GB/s   5e+08GB/s   4e+08GB/s
+    Kernel: Phase2(int*, int, int)
+        157                              inst_integer                      Integer Instructions    22004992    22004992    22004992
+        157                    shared_load_throughput             Shared Memory Load Throughput  1812.2GB/s  1972.5GB/s  1922.9GB/s
+        157                   shared_store_throughput            Shared Memory Store Throughput  1632.6GB/s  1775.6GB/s  1731.3GB/s
+        157                            gld_throughput                    Global Load Throughput  36.792GB/s  40.093GB/s  39.070GB/s
+        157                            gst_throughput                   Global Store Throughput   8e+07GB/s   8e+07GB/s   8e+07GB/s
+    Kernel: Phase3(int*, int, int)
+        157                              inst_integer                      Integer Instructions  1445523968  1445523968  1445523968
+        157                    shared_load_throughput             Shared Memory Load Throughput  2243.7GB/s  2418.0GB/s  2391.3GB/s
+        157                   shared_store_throughput            Shared Memory Store Throughput  550.43GB/s  595.67GB/s  588.85GB/s
+        157                            gld_throughput                    Global Load Throughput  282.02GB/s  303.72GB/s  300.38GB/s
+        157                            gst_throughput                   Global Store Throughput   4e+06GB/s   4e+06GB/s   4e+06GB/s
+numV: 5000
+numE: 7594839

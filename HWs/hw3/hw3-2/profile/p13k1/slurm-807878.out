@@ -1,0 +1,16 @@
+==255930== NVPROF is profiling process 255930, command: ./hw3-2 ./cases/p13k1 ./outputs/p13k1
+==255930== Some kernel(s) will be replayed on device 0 in order to collect all events/metrics.
+==255930== Profiling application: ./hw3-2 ./cases/p13k1 ./outputs/p13k1
+==255930== Profiling result:
+==255930== Metric result:
+Invocations                               Metric Name                        Metric Description         Min         Max         Avg
+Device "NVIDIA GeForce GTX 1080 (0)"
+    Kernel: Phase3(int*, int, int)
+        204                        achieved_occupancy                        Achieved Occupancy    0.926657    0.932237    0.930184
+        204                             sm_efficiency                   Multiprocessor Activity      99.86%      99.95%      99.94%
+        204                    shared_load_throughput             Shared Memory Load Throughput  3002.6GB/s  3074.2GB/s  3029.7GB/s
+        204                   shared_store_throughput            Shared Memory Store Throughput  250.22GB/s  256.19GB/s  252.48GB/s
+        204                            gld_throughput                    Global Load Throughput  187.66GB/s  192.14GB/s  189.36GB/s
+        204                            gst_throughput                   Global Store Throughput  62.555GB/s  64.046GB/s  63.119GB/s
+n: 13056
+pitch: 52224

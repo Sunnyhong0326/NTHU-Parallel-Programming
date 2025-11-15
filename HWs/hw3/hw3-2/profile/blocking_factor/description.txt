@@ -1,0 +1,5 @@
+testcase: c20.1
+numV: 5000
+numE: 7594839
+time command: srun nvprof ./hw3-2 ./cases/c20.1 ./outputs/c20.1
+metrics command: srun nvprof --metrics inst_integer,shared_load_throughput,shared_store_throughput,gld_throughput,gst_throughput ./hw3-2 ./cases/c20.1 ./outputs/c20.1
